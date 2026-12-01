@@ -7,3 +7,7 @@ const students = [
 ];
 
 // เริ่มเขียนโค้ดตรงนี้
+
+const result = students.filter((std)=>(std.score>50)).map((std)=>std.score*110/100).reduce((acc,cur)=>acc+cur);
+
+console.log(`Total score is ${result}`)
